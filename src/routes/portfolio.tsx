@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/portfolio')({
   component: PortfolioPage,
@@ -12,29 +12,29 @@ function PortfolioPage() {
       </h1>
 
       <p className="text-gray-400 max-w-lg text-lg mb-10 leading-relaxed">
-        Check out our latest shoots, behind-the-scenes clips, and recent visual
+        Check out our latest drone filming, commercial shoots, and recent
         projects over on Instagram.
       </p>
 
+      {/* Large Instagram Link */}
       <a
         href="https://instagram.com"
         target="_blank"
         rel="noopener noreferrer"
         className="w-full max-w-md py-5 px-8 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 text-white text-xl font-semibold shadow-lg hover:opacity-90 transition mb-8"
       >
-        Follow @YOUR_INSTAGRAM_HANDLE on Instagram →
+        Follow @aaronsvisualsuk on Instagram →
       </a>
 
+      {/* Nice Text Linking to Your Site */}
       <p className="text-gray-300 text-base max-w-md">
-        Want to browse our full gallery and past projects?{' '}
-        <a
-          href="https://YOUR_PORTFOLIO_LINK_HERE"
-          target="_blank"
-          rel="noopener noreferrer"
+        Want to see what we offer or book a shoot?{' '}
+        <Link
+          to="/services"
           className="text-white underline underline-offset-4 font-semibold hover:text-gray-300"
         >
-          View our full portfolio here
-        </a>
+          Explore our services on Aarons Visuals
+        </Link>
         .
       </p>
     </main>
