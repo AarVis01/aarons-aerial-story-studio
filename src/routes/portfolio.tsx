@@ -19,8 +19,6 @@ function PortfolioPage() {
       {/* Large Instagram Link */}
       <a
         href="https://instagram.com"
-        target="_blank"
-        rel="noopener noreferrer"
         className="w-full max-w-md py-5 px-8 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 text-white text-xl font-semibold shadow-lg hover:opacity-90 transition mb-8"
       >
         Follow @aaronsvisualsuk on Instagram →
