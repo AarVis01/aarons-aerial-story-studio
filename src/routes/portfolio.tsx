@@ -5,6 +5,20 @@ export const Route = createFileRoute('/portfolio')({
 })
 
 function PortfolioPage() {
+  const handleInstagramClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    const isIOS =
+      /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+
+    if (isIOS) {
+      e.preventDefault()
+      window.location.href = 'instagram://user?username=aaronsvisualsuk'
+      setTimeout(() => {
+        window.location.href = 'https://instagram.com'
+      }, 800)
+    }
+  }
+
   return (
     <main className="min-h-screen bg-[#111111] text-white flex flex-col items-center justify-center px-6 py-24 text-center">
       <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
@@ -19,6 +33,7 @@ function PortfolioPage() {
       {/* Large Instagram Link */}
       <a
         href="https://instagram.com"
+        onClick={handleInstagramClick}
         className="w-full max-w-md py-5 px-8 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 text-white text-xl font-semibold shadow-lg hover:opacity-90 transition mb-8"
       >
         Follow @aaronsvisualsuk on Instagram →
